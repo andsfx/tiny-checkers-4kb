@@ -1,8 +1,8 @@
 # tiny-checkers-4kb
 
-[![make.fun · tiny-checkers-01-run-20261201](https://api.rdhx.tech/v1/media/MLSHLoUVC_hNwTk5V5wymAcOCwNqXMv9y0VDTDeia7HggfCpanDBgOdCjulOGBab6-HWLQ0HkApFTkXCCAu7H477DJ0rzR2lLEFf-DATME3nyNqR7UApz00YIQhv1CDJmynXuWIcvaahDaI)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
-[![rank](https://api.rdhx.tech/v1/media/5_5cBRG4ZqRZBoaSiuJ9AQ9bdPb-8_aM8EtBmYHRzt_dmpW2lBKzyyiw8F8rGQ_ffiIraCDlAXgMoWFvdBidkT1i0GNVHqjSxoOLQpwwGJz7V08moscdTTvLznBkd27v3zFuic9PQLQgP8PRW4ceOOeV3UztCA_7cLos5h9aZLYRyv0r2GYG22w)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
-[![reward](https://api.rdhx.tech/v1/media/t0IWWzUTPAaGMZGhGNYCInEzm5hNP0j32qhhbh89a8A3Rs1H0O2Zc9f9ohCMVmk1qZbg0QyXRnegZne-8AhpasrmmaDGLjrsExQGzNs_bXKUTFb-m99ZZ8D31RO27T6TO3IZ4sbaiOVSYdHMfZDDPH0vzYUyTKciobPv0ob7S0eZPCiXTaAr8O8_rQ)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/andsfx/tiny-checkers-4kb/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/andsfx/tiny-checkers-4kb/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 An English-draughts engine that fits in 4 KB of Python. It plays the house ladder one game at a time through the environment make.fun serves:
 
