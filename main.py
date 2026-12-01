@@ -93,9 +93,7 @@ def se(b,s,d,a,be,n):
  global nodes
  nodes+=1
  if nodes>LIM:raise Cut
- if n>=40:
-  e=ev(b)*(1 if s==0 else -1)
-  return 0
+ if n>=40:return 0
  if d<=0:
   g=gen(b,s,1)
   if not g:return ev(b)*(1 if s==0 else -1)
