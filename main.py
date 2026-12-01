@@ -32,10 +32,8 @@ def gen(b,s,c=0):
      b[i]=0;b[m]=0;c=cr(v,j);b[j]=v+1 if c else v
      C(b,s,j,(i,j),(m,),caps,c)
      b[j]=0;b[m]=t;b[i]=v
- if caps:
-  if len(caps)>1:caps.sort(key=lambda x:-len(x[1]))
-  return caps
- if c:return caps
+ if len(caps)>1:caps.sort(key=lambda x:-len(x[1]))
+ if caps or c:return caps
  q=[]
  for i in range(32):
   v=b[i]
